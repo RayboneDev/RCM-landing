@@ -1,0 +1,156 @@
+Build a complete, responsive, developer-focused B2B SaaS website in **Persian (Farsi)** with full **RTL (`dir="rtl"`, `lang="fa"`)** layout for my push notification service, **RCM**, modeled after the clean engineering-first design of `pushy.me` and its interactive live demo (`pushy.me/docs/resources/demo`).
+
+---
+
+### 1. Language, RTL & Visual System
+- **Language & Direction:** 100% natural, idiomatic Persian UI copy. Set `dir="rtl"` and `lang="fa"` on the root HTML element.
+- **LTR Exceptions:** Force `dir="ltr"` and a clean monospace font (`JetBrains Mono` or `ui-monospace`) for Device IDs, API tokens, code snippets, URLs, version tags, and phone numbers.
+- **Typography:** Load **`Vazirmatn`** from Google Fonts (weights 300, 400, 500, 600, 700). Use light/regular weight (300–400) for the Hero H1, bold (700) for section titles, and crisp tabular numbers (`font-variant-numeric: tabular-nums`) for metrics and KPIs.
+- **Color Palette:**
+  - Alternating Light Surfaces: Pure White (`#FFFFFF`) and Soft Gray (`#F7F8FA`)
+  - Dark Contrast Bands (Hero, Enterprise Section, Footer): Deep Charcoal (`#22252A`)
+  - Primary Brand Accent: Coral Red (`#EB5757`) for primary CTAs, active tabs, and logo accent
+  - Secondary Metric Accent: Teal/Emerald (`#1ABC9C`) for delivery success states, balance cards, and positive chart indicators
+  - Text Colors: Dark Slate (`#2D3138`) for headings, Muted Gray (`#6B7280`) for body text
+- **RTL Layout Polish:** Ensure all flexbox/grid alignments, icon spacing, directional arrows, chart legends, and mobile menus mirror cleanly for RTL reading order.
+
+---
+
+### 2. Navigation & Page Structure
+Build this as a seamless, high-converting landing page with either a dedicated `/demo` route **or** smooth-scrolling navigation linking directly to the interactive Live Demo section so visitors can test immediately without friction.
+
+#### 1. Top Navigation Bar (Sticky)
+- **Right side (RTL start):** Minimalist cloud/signal vector icon + bold brand wordmark `[نام برند شما]`.
+- **Left side (RTL end):** Clean navigation links: `خانه`، `ویژگی‌ها`، `دموی زنده`، `سازمانی`، `تعرفه‌ها`، `مستندات`، `ورود` + a solid coral-red CTA button `شروع رایگان`.
+
+#### 2. Full-Bleed Dark Hero Section
+- **Background:** Dark charcoal (`#22252A`) with a subtle atmospheric background image of someone holding a lit smartphone under a dark gradient overlay for crisp white text contrast.
+- **Center-aligned content:**
+  - H1: `ارسال آنی و فوق‌العاده پایدار پوش نوتیفیکیشن`
+  - Subtitle: `زیرساخت ارسال نوتیفیکیشن چندپلتفرمی و مستقل، طراحی‌شده برای اپلیکیشن‌های حساس، پرترافیک و ماموریت‌محور.`
+  - Button Row: Primary coral button `شروع رایگان` + Secondary white-outline button `تست در دموی زنده` (scrolls/navigates to the interactive demo).
+  - Microcopy below buttons: `شروع رایگان تا ۱۰۰ دستگاه فعال • بدون نیاز به کارت بانکی`
+
+#### 3. Social Proof / Client Logo Strip
+- Light gray (`#F7F8FA`) horizontal strip directly under the hero.
+- Centered caption: `مورد اعتماد تیم‌های فنی و کسب‌وکارهای پیشرو`
+- Row of 5–6 muted monochrome placeholder company logos.
+
+#### 4. Core Capabilities Grid (3x2 Layout on White Background)
+- Section Heading: `ارسال مطمئن نوتیفیکیشن، دقیقاً در لحظه‌ای که مهم است`
+- 6 cards/items (2 rows of 3 on desktop, stacked on mobile), each with a minimal coral/slate line icon, bold title, and concise 2-line Persian description:
+  1. **پایداری و نرخ تحویل بالا:** پروتکل اتصال پایدار اختصاصی برای افزایش چشمگیر نرخ تحویل فوری حتی در شرایط شبکه ناپایدار.
+  2. **مستقل و بدون محدودیت جغرافیایی:** عملکرد پایدار روی همه دستگاه‌ها، از جمله دستگاه‌های بدون سرویس‌های گوگل (Non-GMS) و شبکه‌های داخلی.
+  3. **سرعت در مقیاس میلی‌ثانیه:** تحویل آنی پیام‌ها به دستگاه‌های متصل با کمترین تاخیر ممکن.
+  4. **پشتیبانی چندپلتفرمی:** کتابخانه‌های بومی و سبک برای اندروید، iOS، مرورگرهای وب و فریم‌ورک‌های کراس‌پلتفرم.
+  5. **قیمت‌گذاری شفاف و مقیاس‌پذیر:** پرداخت متناسب با رشد واقعی کاربران فعال، مناسب برای استارتاپ‌ها تا سازمان‌های بزرگ.
+  6. **مقیاس‌پذیری خودکار:** زیرساخت ابری انعطاف‌پذیر که بدون افت سرعت همگام با رشد کاربران شما مقیاس می‌گیرد.
+
+#### 5. Supported Platforms & SDKs Strip
+- Light gray background, heading: `پشتیبانی کامل از پلتفرم‌ها و فریم‌ورک‌های محبوب`
+- Clean icon row with labels: Android، iOS، Web Push، Flutter، React Native، Java/Kotlin، Node.js، Ionic، .NET MAUI.
+
+#### 6. Technical Deep-Dive Pillars (3-Column Row on White)
+- Highlight developer-grade engineering advantages:
+  1. **اتصال پایدار و کم‌مصرف:** استفاده از پروتکل سبک با مصرف حداقلی باتری و اینترنت، بدون وابستگی اجباری به زیرساخت‌های شخص ثالث.
+  2. **ارسال گروهی با تاپیک (Pub/Sub):** عضویت پویا کاربران در موضوعات مختلف و ارسال هدفمند پیام به میلیون‌ها دستگاه با یک درخواست API.
+  3. **مستندات شفاف برای توسعه‌دهندگان:** راه‌اندازی کامل SDK و ارسال اولین پوش نوتیفیکیشن از طریق REST API در کمتر از ۵ دقیقه.
+
+#### 7. Enterprise Callout Band (Full-Width Dark Charcoal `#22252A`)
+- Centered or 2-column dark section:
+  - Heading: `نسخه سازمانی [نام برند شما]`
+  - Description: `امکان استقرار اختصاصی روی سرورهای سازمان شما (On-Premises)، پشتیبانی از شبکه‌های ایزوله و داخلی، تضمین آپتایم ۹۹.۹۹۵٪ (SLA) و پشتیبانی فنی ۲۴/۷.`
+  - CTA Button: `درخواست مشاوره سازمانی`
+
+#### 8. Web Dashboard Preview & Analytics Section
+- White background.
+- Heading: `پایش لحظه‌ای نرخ تحویل و رشد دستگاه‌ها`
+- Subtitle: `وضعیت دقیق ارسال پیام‌ها، کاربران متصل و روند جذب دستگاه‌ها را از طریق پنل تحت وب مشاهده کنید.`
+- **Centerpiece Interactive Mock Dashboard Component** inside a subtle browser/window frame (fully RTL in Persian):
+  - Top bar with brand logo and tabs: `نمای کلی`، `کلیدهای API`، `ارسال پیام`، `دستگاه‌ها`، `تنظیمات`
+  - 4 KPI cards in a row:
+    1. `دستگاه‌های فعال` (white card + coral mini bar chart, e.g., `۱۲۸,۴۵۰`)
+    2. `اعتبار حساب` (solid teal `#1ABC9C` card, white text)
+    3. `پیام‌های در صف` (solid coral `#EB5757` card, white text)
+    4. `دستگاه‌های متصل` (white card + teal sparkline, e.g., `۹۴,۱۲۰`)
+  - 2 side-by-side interactive area charts (using Recharts or Chart.js) with Persian hover tooltips:
+    - `روند جذب دستگاه‌ها` (soft coral area)
+    - `نرخ تحویل نوتیفیکیشن` (overlapping coral `ارسال‌شده` vs. teal `تحویل‌شده` showing ~99.8% delivery)
+- 2 concise callouts below the preview: **گزارش‌های دقیق و لحظه‌ای** and **ابزار ارسال مستقیم از پنل**.
+
+---
+
+### 9. Interactive Live Demo Section (`#demo` / `/demo`) — BOTH Web & Android App
+Design this section as a standout, high-trust interactive developer playground modeled on `pushy.me/docs/resources/demo`, supporting **two clear methods: Web Browser Push and Android APK**.
+
+- **Section Header:**
+  - Badge: `بدون نیاز به ثبت‌نام و کدنویسی`
+  - Title: `دموی زنده ارسال پوش نوتیفیکیشن`
+  - Subtitle: `سرعت و پایداری ارسال را همین حالا روی مرورگر خود یا گوشی اندرویدی آزمایش کنید.`
+
+- **Step 1: دریافت شناسه دستگاه (`۱. روش دریافت نوتیفیکیشن را انتخاب کنید`)**
+  Display **2 equal-width interactive cards side-by-side** (stacked on mobile):
+
+  - **Card A — اپلیکیشن اندروید (Android APK):**
+    - Android icon + Title: `تست روی گوشی اندروید`
+    - Prominent coral button: `دانلود مستقیم فایل APK` (links to `/downloads/demo-app.apk` with a subtle LTR badge `v1.0 • 4.2 MB`)
+    - Secondary link/button: `دریافت از کافه‌بازار / گوگل‌پلی` (optional placeholder link)
+    - Compact **QR Code** box inside the card with caption: `برای دانلود مستقیم APK با دوربین گوشی اسکن کنید`
+    - 3-step micro-guide:
+      1. فایل APK را نصب و اپلیکیشن دمو را باز کنید.
+      2. اپلیکیشن به صورت خودکار متصل شده و یک `Device ID` نمایش می‌دهد.
+      3. دکمه کپی را بزنید و شناسه را در کادر پایین وارد کنید.
+
+  - **Card B — مرورگر وب (Web Push):**
+    - Globe/Browser icon + Title: `تست فوری روی همین مرورگر`
+    - Interactive button: `ثبت این مرورگر برای دریافت پیام`
+    - **Interactive Behavior:** When clicked, run a browser Notification API registration flow (or clean interactive simulation if no backend service worker is connected yet):
+      - Requests browser notification permission (`Notification.requestPermission()`).
+      - Switches button/badge to teal `مرورگر با موفقیت ثبت شد ✓`.
+      - Generates/displays a realistic LTR monospace Web Device Token (e.g., `web_9f4c2a81e7b03d5512a9`) with a copy icon.
+      - **Automatically fills** the `Device ID` input in Step 2 below and highlights it gently so the user can click Send immediately.
+    - Helper note: `پشتیبانی از Chrome، Firefox، Edge و Safari (در iOS 16.4 به بالا ابتدا گزینه Add to Home Screen را بزنید).`
+
+- **Step 2: ارسال نوتیفیکیشن آزمایشی (`۲. شناسه دستگاه را وارد و پیام ارسال کنید`)**
+  Clean bordered interactive form card directly below the 2 platform cards:
+  - **Method Indicator Pill:** Shows whether the entered ID looks like an Android token or the registered Web Browser token.
+  - **Field 1 (Required):** Label `شناسه دستگاه (Device ID)`
+    - Text input with `dir="ltr"`, monospace font, placeholder `a6345d0278adc55d3474f5`, and an inline `جای‌گذاری` (Paste from clipboard) button.
+  - **Field 2 (Optional):** Label `متن پیام آزمایشی`
+    - Pre-filled Persian text input (max 120 chars): `سلام از [نام برند شما]! پوش نوتیفیکیشن شما در کسری از ثانیه رسید.`
+  - **Submit Button:** Coral-red button `ارسال نوتیفیکیشن آزمایشی` with spinner loading state (`در حال ارسال...`).
+  - **Live Delivery Feedback Box (appears after submit):**
+    - **If Web Push demo is active & permission granted:** Also trigger an actual native `new Notification(...)` pop-up in the user's browser so the visitor truly sees and hears a real notification arrive immediately!
+    - **Success State (teal accent):** Checkmark icon + `نوتیفیکیشن با موفقیت ارسال شد!` + dispatch latency badge (`زمان ارسال: ۳۸ میلی‌ثانیه`) + subtle follow-up line: `پیام را دریافت نکردید؟ وضعیت Do Not Disturb دستگاه را بررسی کنید یا با تیم فنی ما تماس بگیرید.`
+    - **Validation / Error State (coral accent):** Friendly Persian error message if the Device ID is empty or malformed.
+
+- **Step 3: Open-Source Proof Strip (inside or right under the Demo section)**
+  - Compact dark-gray or bordered strip:
+  - Text: `کد منبع اپلیکیشن دموی اندروید و وب را بررسی کنید تا ببینید راه‌اندازی SDK چقدر ساده است.`
+  - Two clean GitHub outline buttons: `سورس دموی اندروید (GitHub)` and `سورس دموی وب (GitHub)`.
+
+---
+
+### 10. Developer Testimonials (Light Gray `#F7F8FA`)
+- Heading: `تجربه تیم‌های فنی از [نام برند شما]`
+- 3 clean quote cards featuring realistic Persian engineering feedback (mentioning sub-second speed, 99%+ delivery rate, independence from third-party restrictions, and effortless migration) attributed to roles like `معمار نرم‌افزار`، `مدیر فنی (CTO)`، and `توسعه‌دهنده ارشد موبایل`.
+
+### 11. Final Conversion CTA Banner
+- Dark charcoal (`#22252A`) or vibrant coral highlight band:
+- Heading: `ارسال سریع و مطمئن پوش نوتیفیکیشن را همین امروز شروع کنید`
+- Subtitle: `پلن رایگان دائمی برای شروع و تست کامل زیرساخت، بدون نیاز به کارت بانکی.`
+- Primary Button: `ساخت حساب رایگان`
+
+### 12. Clean Multi-Column Footer (Dark Charcoal `#22252A`)
+- 4 RTL columns:
+  1. Brand logo + brief Persian tagline + system status indicator (`همه سرویس‌ها فعال هستند` with pulsing green dot).
+  2. `محصول`: ویژگی‌ها، تعرفه‌ها، نسخه سازمانی، دموی زنده
+  3. `توسعه‌دهندگان`: مستندات فنی، مرجع REST API، SDKها، تغییرات نسخه‌ها
+  4. `ارتباط با ما`: درباره ما، تماس با پشتیبانی، قوانین و حریم خصوصی، ایمیل و لینک شبکه‌های اجتماعی (GitHub / LinkedIn / Telegram)
+
+---
+
+### 13. Technical & UX Requirements
+- Build with clean React + Tailwind CSS + Lucide icons (or semantic HTML/Tailwind/Vanilla JS).
+- Mobile-first responsive design with max container width `1200px` and generous vertical breathing room.
+- Structure the demo submission handler cleanly around a single async function (e.g., `sendDemoNotification(deviceId, message)`) with clear inline comments showing where to connect my real backend endpoint (`POST /api/demo/send`), while gracefully falling back to local browser notifications + realistic simulated dispatch when running in preview mode.

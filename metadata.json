@@ -1,0 +1,6 @@
+{
+  "name": "RCM — سرویس ارسال پوش نوتیفیکیشن",
+  "description": "زیرساخت ارسال آنی و فوق‌العاده پایدار پوش نوتیفیکیشن چندپلتفرمی و مستقل برای اپلیکیشن‌های حساس، پرترافیک و ماموریت‌محور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
