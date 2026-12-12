@@ -5,7 +5,7 @@ interface HeroAndTrustProps {
   onOpenAuth: (mode: 'signup' | 'login') => void;
 }
 
-const HERO_IMAGE_PATH = '/src/assets/images/hero_smartphone_dark_1797080309697.jpg';
+const HERO_IMAGE_PATH = `${import.meta.env.BASE_URL}src/assets/images/hero_smartphone_dark_1797080309697.jpg`;
 
 const CLIENT_LOGOS = [
   {
